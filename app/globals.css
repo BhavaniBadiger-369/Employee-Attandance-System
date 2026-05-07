@@ -46,11 +46,15 @@ a {
 
 @media (min-width: 900px) {
   .app-shell:has(.desktop-sidebar-expanded) .main-content {
-    padding-left: 296px;
+    margin-left: 296px;
+    width: min(1440px, calc(100% - 296px));
+    padding-left: 24px;
   }
 
   .app-shell:has(.desktop-sidebar-collapsed) .main-content {
-    padding-left: 112px;
+    margin-left: 112px;
+    width: min(1440px, calc(100% - 112px));
+    padding-left: 24px;
   }
 }
 
